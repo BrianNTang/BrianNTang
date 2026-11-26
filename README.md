@@ -1,6 +1,6 @@
-# Hi, I’m Brian 👋
+# Brian Tang 👋
 
-I’m an AI engineer in Seattle. Lately I’ve been building search systems with turbopuffer. 🐡
+Hey, I’m a senior AI engineer at Alkami, working remotely from Seattle. Lately I’ve been building search systems with turbopuffer. 🐡
 
 ![A ferry crosses Elliott Bay in front of the Seattle skyline and Mount Rainier.](assets/seattle-waterfront.webp)
 

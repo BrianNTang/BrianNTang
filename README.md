@@ -1,12 +1,15 @@
-Hi ![Wave](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Brian Tang
-==================================================================================================================================
+# Brian Tang
 
-Software Engineer
----------------------------
+**Senior AI Engineer at Alkami** · Seattle · [LinkedIn](https://www.linkedin.com/in/linkbriantang/)
 
-<img src="https://komarev.com/ghpvc/?username=BrianNTang&style=flat-square&color=blue" alt=""/>
+I’m building **search and retrieval systems** with [turbopuffer](https://turbopuffer.com/). Before joining Alkami, I spent two years at **Capital One** working as both a software engineer and a data engineer.
 
-Software engineer with experience in the security, biotech, and financial services industries.
+![A ferry crosses Elliott Bay in front of the Seattle skyline and Mount Rainier.](assets/seattle-waterfront.webp)
 
-* 🌍  I'm based in US-Central (CST)
-* 🧠  I'm currently engaged in learning about financial services.
+## A few things I’ve built
+
+**Research tools at Plexium.** Our team brought biotech research data together in an AWS data lake so scientists could query it in one place. I built the SvelteKit interface, Django APIs, and PostgreSQL databases. [Read my project notes](https://brianntang.github.io/readme/#/article/plexium)
+
+**Live video tools at Airship AI.** I built web controls for networks of cameras and audio devices. I also designed Java API endpoints and a MySQL schema that several products shared. [Inside the video platform](https://brianntang.github.io/readme/#/article/airship-ai)
+
+**A VR game you play by relaxing.** For *Relax the Force*, our hackathon team made virtual blocks float as the player relaxed. My part was getting skin sensor readings from an Arduino into Unity. [Watch the demo on Devpost](https://devpost.com/software/zenhacks-1l5ec9)
